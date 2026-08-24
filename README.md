@@ -1,6 +1,6 @@
 # Allen-Cahn Low-Frequency Tail Certificate
 
-Low-frequency observer transformation and high-frequency dissipative tail certification for Allen-Cahn dynamics.
+研究低频观测器变换、高频扩散耗散和二者耦合，判断 Allen--Cahn 稳定证书失败是否来自高频尾项。
 
 ## 入口
 
@@ -11,3 +11,6 @@ Low-frequency observer transformation and high-frequency dissipative tail certif
 - `out/`：原始运行输出
 - `report/`：整理后的分析与结论
 - `tool/`：实验辅助工具
+
+本仓库从原综合实验的 `codex/r5-lowfreq-tail` 路线独立出来；来源和冻结提交见
+`docs/source-provenance.md`。

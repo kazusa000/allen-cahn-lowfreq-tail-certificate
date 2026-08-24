@@ -1,9 +1,17 @@
 [project]
-name = "allen-cahn-low-frequency-tail-certificate"
+name = "allen-cahn-lowfreq-tail-certificate"
 version = "0.1.0"
 description = "Low-frequency observer transformation and high-frequency dissipative tail certification for Allen-Cahn dynamics."
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+gpu = [
+  "torch>=2.4",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
